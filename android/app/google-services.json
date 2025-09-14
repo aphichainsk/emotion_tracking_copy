@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "810224518511",
+    "project_id": "emotion-tracking-9e04b",
+    "storage_bucket": "emotion-tracking-9e04b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810224518511:android:a618298b7610ee32fa549a",
+        "android_client_info": {
+          "package_name": "com.example.emotion_tracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBino2ZFRUL_1xR9Y5Dj5H5rmHFpVQbp6s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
